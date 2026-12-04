@@ -10,8 +10,8 @@ export default function Join() {
     <h2>Your calling, your church or your ministry deserves a home. Open yours today.</h2>
     <p>Pay once, create your account, and your storefront is ready for your first course, audiobook, printable, post or call. The app is free to join.</p>
     <div className="btn-pair">
-      <a className="btn btn-g" href={CHECKOUT_URL} target="_blank" rel="noopener noreferrer">Join for $49</a>
-      <ProCta className="btn btn-ol" href={PRO_CHECKOUT_URL}>Get Creator Pro, $88</ProCta>
+      <ProCta className="btn btn-g" href={CHECKOUT_URL} plan="creator" value={49}>Join for $49</ProCta>
+      <ProCta className="btn btn-ol" href={PRO_CHECKOUT_URL} plan="pro" value={88}>Get Creator Pro, $88</ProCta>
     </div>
     <div className="t"><span>One-time payment</span><span>No monthly storefront fee</span><span>Rooted keeps 10% of each sale, or 5% on Pro, plus Stripe’s card fee</span></div>
     <div style={{ fontSize: '14.5px', color: '#D9C7B3' }}>Already a member? <a href={LOGIN_URL} style={{ color: 'var(--cream)', fontWeight: '600', textDecoration: 'underline' }}>Log in</a></div>

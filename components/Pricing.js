@@ -29,7 +29,7 @@ export default function Pricing() {
           <b>Start here, add Pro any time.</b> Join now, and upgrade to Creator Pro for $39 a year whenever you want the badge, the training and the lower 5% fee.
         </div>
         <div className="btn-row">
-          <a className="btn btn-p" style={{ minHeight: '58px', fontSize: '17px' }} href={CHECKOUT_URL} target="_blank" rel="noopener noreferrer">Join for $49</a>
+          <ProCta className="btn btn-p" style={{ minHeight: '58px', fontSize: '17px' }} href={CHECKOUT_URL} plan="creator" value={49}>Join for $49</ProCta>
           <div className="small">Pay once by card through Stripe, then create your account straight away.</div>
         </div>
       </div>
@@ -56,7 +56,7 @@ export default function Pricing() {
           <b>It can pay for itself.</b> The extra 5% you keep covers the $39 yearly renewal once you have sold $780.
         </div>
         <div className="btn-row">
-          <ProCta className="btn btn-g" style={{ minHeight: '58px', fontSize: '17px' }} href={PRO_CHECKOUT_URL}>Get Creator Pro, $88 first year</ProCta>
+          <ProCta className="btn btn-g" style={{ minHeight: '58px', fontSize: '17px' }} href={PRO_CHECKOUT_URL} plan="pro" value={88}>Get Creator Pro, $88 first year</ProCta>
           <div className="small">
             Already a member?{' '}
             {UPGRADE_CHECKOUT_URL ? <a href={UPGRADE_CHECKOUT_URL} target="_blank" rel="noopener noreferrer">Upgrade for $39 a year</a> : <span>Upgrade for $39 a year (opens soon)</span>}

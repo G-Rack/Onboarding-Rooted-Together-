@@ -1,4 +1,5 @@
-
+import StoreLink from '@/components/StoreLink'
+import { APP_STORE_URL, PLAY_STORE_URL } from '@/lib/config'
 export default function AppSection() {
   return (
     <>
@@ -174,6 +175,11 @@ export default function AppSection() {
 
     <div style={{ marginTop: '72px', textAlign: 'center' }}>
       <a className="btn btn-p" href="#pricing">See plans and join</a>
+      <div style={{ marginTop: '18px', display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '10px', alignItems: 'center' }}>
+        <span style={{ fontSize: '14.5px', opacity: 0.8 }}>Want to look around first? Get the free app:</span>
+        <StoreLink href={APP_STORE_URL} store="app_store">App Store</StoreLink>
+        <StoreLink href={PLAY_STORE_URL} store="google_play">Google Play</StoreLink>
+      </div>
     </div>
   </div>
 </section>

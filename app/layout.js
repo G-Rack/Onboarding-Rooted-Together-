@@ -23,7 +23,8 @@ export const metadata = {
   title,
   description,
   openGraph: { title, description, siteName: SITE_NAME, type: 'website' },
-  twitter: { card: 'summary', title, description },
+  twitter: { card: 'summary_large_image', title, description },
+  alternates: { canonical: '/' },
 }
 
 export const viewport = {
