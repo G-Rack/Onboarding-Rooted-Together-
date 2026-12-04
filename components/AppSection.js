@@ -13,7 +13,7 @@ export default function AppSection() {
       </div>
       <div className="included">
         <div className="k"><b>Free</b><span>to join the app</span></div>
-        <p><strong>The app is free to join.</strong> Explore, Directory and your Profile are free to use. Messaging people and joining or leading a Spiritual Family circle are part of optional app Premium, $49 a year or $5.99 a month, billed through Apple or Google.</p>
+        <p><strong>The app is free to join.</strong> Explore, Directory and your Profile are free to use. Messaging people and joining or leading a Spiritual Family circle are free in the app too.</p>
       </div>
     </div>
 
@@ -95,7 +95,7 @@ export default function AppSection() {
         <p className="lead">You were never meant to lead alone. Search the directory by name or focus, then start a private conversation with the mothers, pastors and leaders who understand your season.</p>
         <ul className="feat">
           <li><svg className="ico"><use href="#i-check"/></svg><span><b>Search by focus.</b> Marriage, grief, church planting, prayer. Filter by mothers, pastors, seekers or assistants.</span></li>
-          <li><svg className="ico"><use href="#i-check"/></svg><span><b>Message anyone you connect with.</b> One-to-one chat. You can always read what people send you, and starting and replying to conversations is part of optional app Premium.</span></li>
+          <li><svg className="ico"><use href="#i-check"/></svg><span><b>Message anyone you connect with.</b> One-to-one chat. You can always read what people send you, and starting and replying to conversations is free in the app.</span></li>
           <li><svg className="ico"><use href="#i-check"/></svg><span><b>Grow with purpose.</b> Every connection here is rooted in faith, not follower counts.</span></li>
         </ul>
       </div>
@@ -177,8 +177,8 @@ export default function AppSection() {
       <a className="btn btn-p" href="#pricing">See plans and join</a>
       <div style={{ marginTop: '18px', display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '10px', alignItems: 'center' }}>
         <span style={{ fontSize: '14.5px', opacity: 0.8 }}>Want to look around first? Get the free app:</span>
-        <StoreLink href={APP_STORE_URL} store="app_store">App Store</StoreLink>
-        <StoreLink href={PLAY_STORE_URL} store="google_play">Google Play</StoreLink>
+        <StoreLink href={APP_STORE_URL} store="ios">App Store</StoreLink>
+        <StoreLink href={PLAY_STORE_URL} store="android">Google Play</StoreLink>
       </div>
     </div>
   </div>
